@@ -228,12 +228,12 @@ if __name__ == "__main__":
 
 # Reflection Questions
 # 1. A tuple stores fixed workshop names. A list is better if workshops may change.
-# 2. The dictionary finds a student's workshop by using their name as the key.
-# 3. add() adds a student to checked_in and does not add the same student twice.
+# 2. The dictionary finds a student's workshop using their name as the key.
+# 3. add() adds a student to checked_in once, even if they are checked in already.
 # 4. set difference finds registered students who have not checked in.
 # 5. pop() removes and returns one random checked-in student.
-# 6. clear() removes every check-in, but registrations stay unchanged.
-# 7. Registering a student adds a new key and workshop value to the dictionary.
-# 8. Changing a workshop updates the value stored for an existing student key.
-# 9. set intersection finds students who are both registered for and checked into a workshop.
-# 10. The menu exits when choice 10 ends the while loop.
+# 6. clear() removes every check-in, but the registrations stay unchanged.
+# 7. Registering a student adds a new name and workshop to the dictionary.
+# 8. Changing a workshop updates the workshop value for an existing student.
+# 9. set intersection finds students checked in for the selected workshop.
+# 10. Choice 10 ends the while loop and exits the program.
